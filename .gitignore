@@ -1,0 +1,9 @@
+node_modules/
+dist/
+engine-bin/
+package-engine/
+release/
+engine/bin/
+engine/obj/
+.env
+.env.*
